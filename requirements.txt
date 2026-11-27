@@ -1,0 +1,6 @@
+mcp>=2.0.0
+onec_dtools>=0.5.0
+python-docx>=1.1.0
+pywin32>=306
+psutil>=5.9.0
+pillow>=10.0.0

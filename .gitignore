@@ -1,0 +1,48 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# AI agent / IDE local state (НИКОГДА не загружать на GitHub!)
+.gemini/
+.agents/
+.vscode/
+.idea/
+.cursor/
+.claude/
+
+# 1C infobases, dumps, backups & artifacts
+*.1CD
+*.1cd
+*.dt
+*.cf
+*.cfu
+*.cfe
+*.epf
+*.erf
+КонфигурацияXML/
+База*/
+InfoBase*/
+TestIB*/
+
+# Temporary files, screenshots & logs
+*.log
+*.tmp
+*.bak
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.pdf
+*.drawio
+*.txt
+!requirements.txt
+scratch/
+screenshots/
+temp/
+tmp/
+build_*.py
+verify_*.py
